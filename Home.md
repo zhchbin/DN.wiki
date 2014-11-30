@@ -4,3 +4,10 @@
 * http://zeromq.org/
 * http://libevent.org/
 * http://www.wangafu.net/~nickm/libevent-book/
+* http://www.codedump.info/?cat=24
+
+## 进度与安排
+
+* `2014/11/30` 通过Echo的例子熟悉了Google Protobuf的使用；阅读了`eventrpc`源码，了解了如何使用`libevent`和`protobuf`实现一个C++的RPC模块。
+
+* 接下来先在Linux平台上实现出一个C++ RPC的基础库，方便后续开发。
