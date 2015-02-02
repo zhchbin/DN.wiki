@@ -38,3 +38,7 @@
 $ ./configure.py --bootstrap
 ```
 运行上面的命令，在生成`build.ninja（ninja用的编译文件）`的过程中，同时会编译出一个版本的`ninja`，然后使用该可执行程序重新根据生成的`build.ninja`编译出可以使用的`ninja`。目前感觉后面这一步有点多余。
+
+## 链接
+* http://martine.github.io/ninja/manual.html
+* http://guiquanz.me/2014/07/28/a_intro_to_Ninja/
